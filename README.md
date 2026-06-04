@@ -1,6 +1,6 @@
 # Galaxy Tab USB KVM
 
-노트북의 키보드와 터치패드를 ADB USB로 연결된 Galaxy Tab에서 쓰기 위한 작은 `scrcpy` 래퍼입니다.
+노트북의 키보드와 터치패드를 ADB USB로 연결된 Galaxy Tab에서 쓰기 위한 작은 software kvm daemon입니다.
 
 ## Focus-independent Daemon
 
