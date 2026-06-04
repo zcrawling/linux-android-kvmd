@@ -1,0 +1,12 @@
+[Unit]
+Description=Galaxy Tab focus-independent keyboard/mouse daemon
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/tablet-kvmd --backend aoa
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=default.target
